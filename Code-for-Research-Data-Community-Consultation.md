@@ -12,3 +12,9 @@ As with all significant COUNTER projects, this proposal is subject to community 
 * Through our GitHub repository: https://github.com/Project-Counter/CodeRD/wiki 
 * Through our Google form: https://forms.gle/4JZpnLJ4qMexfMWj8 
 * By emailing our Executive Director: tasha@countermetrics.org 
+
+# Project rationale
+The CRD was originally aimed at repositories hosting data, while R5.1 now accounts for the needs of mixed-content repositories. Maintaining two Codes requires duplication of effort and resources, and runs a risk of data usage counts being processed differently over time depending on the Code the repository is applying. To facilitate consistency in usage reports for data and reduce duplication of efforts, we recommend merging the two Codes.
+
+# How this consultation is structured
+You’ll see that this consultation is split into sections. Within each section there is a description of the similarities and differences between R5.1 and the CRD, followed by the specific question(s) we have for our community.
