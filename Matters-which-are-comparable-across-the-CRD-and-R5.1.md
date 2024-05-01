@@ -6,11 +6,7 @@ As mentioned in the Background, there is a great deal of overlap between the CRD
 * Both Codes handle zero usage and missing fields in the same way.
 
 Two further aspects are functionally the same, but with slightly different naming conventions:
-* CRD specifies four ‘Dataset’ Metric_Types which map to R5.1 ‘Item’ Metric_Types
-** Total_Dataset_Investigations = Total_Item_Investigations
-** Unique_Dataset_Investigations = Unique_Item_Investigations
-** Total_Dataset_Requests = Total_Item_Requests
-** Unique_Dataset_Requests = Unique_Item_Requests
+* CRD specifies four ‘Dataset’ Metric_Types which map to R5.1 ‘Item’ Metric_Types: Total_Dataset_Investigations = Total_Item_Investigations; Unique_Dataset_Investigations = Unique_Item_Investigations; Total_Dataset_Requests = Total_Item_Requests; Unique_Dataset_Requests = Unique_Item_Requests
 * Access_Method Machine in the CRD is labelled as TDM in R5.1
 
 # Questions for repositories
